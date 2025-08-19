@@ -1,0 +1,298 @@
+/* General Styles */
+:root {
+  --primary-color: #ff4786;
+  --background-color: #141414;
+  --text-color: #ffffff;
+  --secondary-color: #564d4d;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--background-color) !important;
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  color: var(--primary-color);
+}
+
+.checkout-container {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #fdf4f4;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.checkout-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.order-summary {
+  flex: 2;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+}
+
+.order-summary, .checkout-form {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.checkout-form {
+  color: #333; /* Dark text for better readability */
+}
+
+
+.order-summary h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.order-items-wrap ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.movie-item {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 20px;
+}
+
+.movie-img img {
+  width: 100px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.movie-details {
+  flex: 1;
+}
+
+.movie-details h1 {
+  font-size: 1.2rem;
+  margin: 0;
+  color: var(--primary-color);
+}
+
+.movie-details-text {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: gray;
+  line-height: 1.1;
+}
+
+.total {
+  font-size: 1.2rem;
+  margin-top: 20px;
+  color: var(--primary-color);
+}
+
+.total span {
+  color: gray;
+}
+
+.showtime-section {
+  margin-top: 20px;
+  display: none;
+}
+.showtime-day {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+.showtime-day h5 {
+  margin-bottom: 10px;
+  color: #333;
+  font-weight: 600;
+}
+.time-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.time-btn {
+  padding: 8px 16px;
+  border: 2px solid #007bff;
+  background-color: white;
+  color: #007bff;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  font-weight: 500;
+}
+.time-btn:hover {
+  background-color: #007bff;
+  color: white;
+}
+.time-btn.selected {
+  background-color: #007bff;
+  color: white;
+}
+.cinema-location-section {
+  margin-bottom: 20px;
+}
+.location-select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 16px;
+}
+
+.hidden-inputs {
+  display: none;
+}
+
+
+.payment-section {
+  margin-top: 30px;
+  padding: 25px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.payment-section h3 {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.payment-details {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.payment-details p {
+  color: #333;
+}
+
+#submitBtn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1rem;
+}
+
+
+.payment-section .btn {
+  background-color: #ff4786;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.payment-section .btn:hover {
+  background-color: #ec2f3e;
+}
+
+#submitBtn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1rem;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .checkout-grid {
+    flex-direction: column;
+  }
+
+  .order-summary {
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+  }
+}
+
+
+
+        /* .showtime-selection {
+            margin-top: 20px;
+        }
+
+        .showtime-dates {
+            margin-top: 15px;
+            display: none;
+        }
+
+        .showtime-dates.active {
+            display: block;
+        }
+
+        .date-section {
+            margin-bottom: 20px;
+        }
+
+        .date-title {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .time-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .time-btn {
+            padding: 8px 16px;
+            border: 2px solid #ddd;
+            background: white;
+            color: #333;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .time-btn:hover:not(:disabled) {
+            border-color: #007bff;
+            color: #007bff;
+        }
+
+        .time-btn.selected {
+            background: #007bff;
+            color: white;
+            border-color: #007bff;
+        }
+
+        .time-btn.unavailable {
+            background: #f8f9fa;
+            color: #6c757d;
+            border-color: #dee2e6;
+            cursor: not-allowed;
+        }
+
+        .seats-info {
+            font-size: 12px;
+            color: #6c757d;
+            margin-left: 5px;
+        }
+     */

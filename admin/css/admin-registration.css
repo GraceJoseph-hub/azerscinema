@@ -1,0 +1,282 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+}
+
+.forms-section {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+}
+
+.section-title {
+  text-align: center;
+  color: #ffffff;
+  font-size: 2.5rem;
+  font-weight: 300;
+  margin-bottom: 2rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.forms {
+  display: flex;
+  justify-content: center;
+}
+
+.form-wrapper {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.form-wrapper:hover {
+  transform: translateY(-2px);
+}
+
+.form {
+  padding: 3rem 2.5rem;
+}
+
+fieldset {
+  border: none;
+  margin-bottom: 1.5rem;
+}
+
+legend {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 400;
+}
+
+.input-block {
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.input-block label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.input-block input {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 2px solid #e1e5e9;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #f8f9fa;
+}
+
+.input-block input:focus {
+  outline: none;
+  border-color: #ff4786;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(255, 71, 134, 0.1);
+}
+
+.input-block input:hover {
+  border-color: #d1d5db;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 1rem;
+  background: linear-gradient(135deg, #ff4786 0%, #ff1e5e 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 1rem;
+}
+
+.btn-login:hover {
+  background: linear-gradient(135deg, #ff1e5e 0%, #ff4786 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 25px rgba(255, 71, 134, 0.3);
+}
+
+.btn-login:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 15px rgba(255, 71, 134, 0.2);
+}
+
+/* Large screens (desktops, 1200px and up) */
+@media (min-width: 1200px) {
+  .section-title {
+    font-size: 3rem;
+  }
+  
+  .form {
+    padding: 3.5rem 3rem;
+  }
+}
+
+/* Medium screens (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .forms-section {
+    max-width: 450px;
+  }
+  
+  .section-title {
+    font-size: 2.25rem;
+  }
+  
+  .form {
+    padding: 2.5rem 2rem;
+  }
+}
+
+/* Small screens (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767px) {
+  .forms-section {
+    max-width: 400px;
+    padding: 15px;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .form {
+    padding: 2rem 1.5rem;
+  }
+  
+  .input-block input {
+    padding: 0.75rem;
+  }
+  
+  .btn-login {
+    padding: 0.875rem;
+    font-size: 1rem;
+  }
+}
+
+/* Extra small screens (portrait phones, less than 576px) */
+@media (max-width: 575px) {
+  body {
+    padding: 10px;
+  }
+  
+  .forms-section {
+    max-width: 100%;
+    padding: 10px;
+  }
+  
+  .section-title {
+    font-size: 1.75rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .form {
+    padding: 1.5rem 1.25rem;
+  }
+  
+  legend {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .input-block {
+    margin-bottom: 1.25rem;
+  }
+  
+  .input-block input {
+    padding: 0.75rem;
+    font-size: 0.95rem;
+  }
+  
+  .btn-login {
+    padding: 0.875rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* Extra small screens (very small phones, less than 375px) */
+@media (max-width: 374px) {
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  .form {
+    padding: 1.25rem 1rem;
+  }
+  
+  legend {
+    font-size: 0.9rem;
+  }
+  
+  .input-block label {
+    font-size: 0.9rem;
+  }
+  
+  .input-block input {
+    padding: 0.625rem;
+    font-size: 0.9rem;
+  }
+  
+  .btn-login {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .form-wrapper {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* Dark mode support (if user prefers dark mode) */
+@media (prefers-color-scheme: dark) {
+  /* Keep the existing dark theme as default */
+}
+
+/* Print styles */
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+  
+  .forms-section {
+    box-shadow: none;
+  }
+  
+  .form-wrapper {
+    box-shadow: none;
+    border: 1px solid #ccc;
+  }
+  
+  .btn-login {
+    background: #666 !important;
+    -webkit-print-color-adjust: exact;
+  }
+}

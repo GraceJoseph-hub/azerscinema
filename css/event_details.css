@@ -1,0 +1,123 @@
+/* event-details.css */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+.event-details-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 6.25rem 1rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.event-poster {
+  position: sticky;
+  top: 1rem;
+}
+
+.event-poster img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.event-info {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.event-info h1 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.event-meta {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.package-description {
+  margin: 2rem 0;
+}
+
+.package-options {
+  margin: 2rem 0;
+}
+
+.package-option {
+  background: #f8f9fa;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+}
+
+.package-option h4 {
+  margin-top: 0;
+  color: #3498db;
+}
+
+.quantity-selector {
+  margin: 1.5rem 0;
+}
+
+.quantity-selector input {
+  width: 60px;
+  padding: 0.5rem;
+  margin-left: 0.5rem;
+}
+
+.add-to-cart-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #2980b9;
+}
+
+.not-found {
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.fixed-alert {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .event-details-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .event-poster {
+    position: static;
+  }
+}

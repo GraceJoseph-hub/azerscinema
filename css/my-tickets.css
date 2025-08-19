@@ -1,0 +1,213 @@
+/* Tickets List Styles */
+.tickets-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.movie-group {
+    margin-bottom: 40px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.movie-group h3 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.tickets-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.ticket-summary {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.ticket-summary .total {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.print-btn {
+    margin-top: 20px;
+    padding: 10px 30px;
+    font-size: 1.1rem;
+}
+
+.no-tickets {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.no-tickets p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* Add this to your existing CSS, either in the <style> tag or your external CSS file */
+
+/* Default styles (mobile-first approach) */
+.tickets-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.movie-group {
+    padding: 15px;
+}
+
+.movie-header {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.movie-poster {
+    margin-right: 0;
+    margin-bottom: 15px;
+}
+
+.ticket3 {
+    width: 100%;
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    .tickets-container {
+        gap: 20px;
+    }
+    
+    .movie-group {
+        padding: 20px;
+    }
+    
+    .ticket3__details p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .tickets-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .movie-header {
+        flex-direction: row;
+        align-items: center;
+    }
+    
+    .movie-poster {
+        margin-right: 20px;
+        margin-bottom: 0;
+    }
+    
+    .ticket-summary {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .ticket-summary .total {
+        margin-bottom: 0;
+    }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+    .tickets-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .movie-title {
+        font-size: 1.7rem;
+    }
+    
+    .ticket3__details p {
+        font-size: 1rem;
+    }
+}
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+    .tickets-container {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+    }
+    
+    .movie-group {
+        padding: 25px;
+    }
+}
+
+/* Print styles */
+@media print {
+    body {
+        background: none !important;
+        font-size: 12pt;
+        color: #000 !important;
+    }
+    
+    .no-print {
+        display: none !important;
+    }
+    
+    .ticket3 {
+        border: 1px solid #000;
+        margin-bottom: 20px;
+        page-break-inside: avoid;
+    }
+    
+    .ticket3__rip {
+        background: #000 !important;
+    }
+    
+    .ticket3__price {
+        color: #000 !important;
+    }
+    
+    .tickets-container {
+        display: block;
+    }
+    
+    .movie-group {
+        break-inside: avoid;
+        margin-bottom: 30px;
+    }
+    
+    .movie-header {
+        display: block;
+    }
+    
+    .movie-poster {
+        display: none;
+    }
+}
+
+/* Special cases for very small screens */
+@media (max-width: 400px) {
+    .ticket3__details p {
+        font-size: 0.8rem;
+    }
+    
+    .ticket-header {
+        font-size: 1.5rem;
+    }
+    
+    .ticket-summary {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .ticket-summary .btn {
+        margin-top: 10px;
+        margin-left: 0 !important;
+        width: 100%;
+    }
+}

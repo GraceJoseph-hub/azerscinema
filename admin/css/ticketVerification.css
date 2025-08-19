@@ -1,0 +1,39 @@
+body {
+  background-color: #f8f9fa;
+}
+.verification-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+.ticket-card {
+  border-left: 5px solid #0d6efd;
+  transition: all 0.3s;
+}
+.ticket-card.used {
+  border-left-color: #dc3545;
+}
+.ticket-card.valid {
+  border-left-color: #198754;
+}
+.ticket-card.expired {
+  border-left-color: #6c757d;
+}
+.ticket-header {
+  color: #0d6efd;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+.ticket-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.status-badge {
+  font-size: 0.9rem;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
